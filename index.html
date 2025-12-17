@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 26.11.25</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.links {
+    max-width: 900px;
+    margin: 0 auto 30px;
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+}
+
+.links a {
+    display: block;
+    margin: 10px 0;
+    color: #60a5fa;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.06);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+th {
+    background: #2563eb;
+    padding: 14px;
+}
+
+td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+tr:hover td {
+    background: rgba(37, 99, 235, 0.15);
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+    table, thead, tbody, th, tr {
+        display: block;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tr {
+        margin-bottom: 20px;
+        background: rgba(255,255,255,0.08);
+        padding: 10px;
+        border-radius: 12px;
+    }
+
+    td {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        text-align: left;
+        border: none;
+    }
+
+    td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        color: #93c5fd;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Task 26.11.25</h1>
+
+<div class="links">
+    <h2>Presentations</h2>
+
+    <a href="https://docs.google.com/presentation/d/1mLgJP5TwG7yeVsdmd-dxVSCMb5D9r7myxHeihaETYwE/edit"
+       target="_blank">
+        📌 Mini Project Presentation
+    </a>
+
+    <a href="https://docs.google.com/presentation/d/1einTthR0vsP0O2hRToRvcQ0QG_ZTPf7UWj3txTnWiaI/edit"
+       target="_blank">
+        📄 Progress Report Certification Presentation
+    </a>
+</div>
+
+<h2>Student Information Table</h2>
+
+<table>
+<thead>
+<tr>
+    <th>Number</th>
+    <th>Full Name</th>
+    <th>Course</th>
+    <th>Student ID</th>
+    <th>Year</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+    <td data-label="Number">1</td>
+    <td data-label="Full Name">Aruzhan Batyrbay</td>
+    <td data-label="Course">Web Development</td>
+    <td data-label="Student ID">WD2025</td>
+    <td data-label="Year">2025</td>
+</tr>
+
+<tr>
+    <td data-label="Number">2</td>
+    <td data-label="Full Name">Student Two</td>
+    <td data-label="Course">Computer Science</td>
+    <td data-label="Student ID">CS102</td>
+    <td data-label="Year">2024</td>
+</tr>
+
+<tr>
+    <td data-label="Number">3</td>
+    <td data-label="Full Name">Student Three</td>
+    <td data-label="Course">IT</td>
+    <td data-label="Student ID">IT330</td>
+    <td data-label="Year">2023</td>
+</tr>
+
+<tr>
+    <td data-label="Number">4</td>
+    <td data-label="Full Name">Student Four</td>
+    <td data-label="Course">Software Engineering</td>
+    <td data-label="Student ID">SE221</td>
+    <td data-label="Year">2025</td>
+</tr>
+
+<tr>
+    <td data-label="Number">5</td>
+    <td data-label="Full Name">Student Five</td>
+    <td data-label="Course">AI Basics</td>
+    <td data-label="Student ID">AI999</td>
+    <td data-label="Year">2024</td>
+</tr>
+</tbody>
+</table>
+
+</body>
+</html>
